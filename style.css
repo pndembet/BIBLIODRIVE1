@@ -1,0 +1,50 @@
+:root {
+    --couleur-fond: #ffc5c5;     /* Fond rouge brique */
+    --couleur-encre: #000000;    /* Brun profond */
+    --couleur-or: #a35757;       /* Bordeaux foncé */
+    --couleur-rose: #ffb3cc;     /* Rose poudré */
+}
+
+body {
+    background-color: var(--couleur-fond) !important;
+    color: var(--couleur-encre) !important;
+    font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+}
+
+h1, h2, h3, .navbar-brand, .fw-bold {
+    font-family: 'Playfair Display', Georgia, serif;
+    letter-spacing: 0.3px;
+}
+
+.navbar {
+    background-color: #FFFFFF !important;
+    border-bottom: 2px solid var(--couleur-or) !important;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+
+.btn-primary {
+    background-color: var(--couleur-encre) !important;
+    border-color: var(--couleur-encre) !important;
+    color: #5e4b4b !important;
+}
+
+.btn-primary:hover {
+    background-color: var(--couleur-or) !important;
+    border-color: var(--couleur-or) !important;
+    color: #FFFFFF !important;
+}
+
+
+.card {
+    border: 1px solid rgba(184, 151, 88, 0.25) !important;
+    border-radius: 12px !important;
+    background-color: #FFFFFF !important;
+}
+
+
+#carouselAcquisitions {
+    border: 2px solid var(--couleur-or) !important;
+    box-shadow: 0 10px 25px rgba(26, 24, 23, 0.12);
+}
